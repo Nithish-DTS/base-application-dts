@@ -1,0 +1,1892 @@
+[
+  {
+    "task_id": "TASK-0001",
+    "task_name": "Data Validation",
+    "project": "Data Warehouse",
+    "assignee": "Arun Pillai",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-04-04"
+  },
+  {
+    "task_id": "TASK-0002",
+    "task_name": "Push Notifications",
+    "project": "Mobile App v2",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-05-14"
+  },
+  {
+    "task_id": "TASK-0003",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-06-03"
+  },
+  {
+    "task_id": "TASK-0004",
+    "task_name": "BI Reporting",
+    "project": "Data Warehouse",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-05-10"
+  },
+  {
+    "task_id": "TASK-0005",
+    "task_name": "API Endpoints",
+    "project": "CRM Redesign",
+    "assignee": "Karthik Rao",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-09-24"
+  },
+  {
+    "task_id": "TASK-0006",
+    "task_name": "Security Review",
+    "project": "Data Warehouse",
+    "assignee": "Kavitha Iyer",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-06-25"
+  },
+  {
+    "task_id": "TASK-0007",
+    "task_name": "Documentation",
+    "project": "Data Warehouse",
+    "assignee": "Karthik Rao",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-08-24"
+  },
+  {
+    "task_id": "TASK-0008",
+    "task_name": "API Integration",
+    "project": "Mobile App v2",
+    "assignee": "Sneha Reddy",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-06-11"
+  },
+  {
+    "task_id": "TASK-0009",
+    "task_name": "Load Testing",
+    "project": "API Gateway",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-05-09"
+  },
+  {
+    "task_id": "TASK-0010",
+    "task_name": "Push Notifications",
+    "project": "Mobile App v2",
+    "assignee": "Meera Gupta",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-02-27"
+  },
+  {
+    "task_id": "TASK-0011",
+    "task_name": "Go-Live Planning",
+    "project": "ERP Migration",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-03-12"
+  },
+  {
+    "task_id": "TASK-0012",
+    "task_name": "Module Configuration",
+    "project": "ERP Migration",
+    "assignee": "Divya Menon",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-03-17"
+  },
+  {
+    "task_id": "TASK-0013",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-06-11"
+  },
+  {
+    "task_id": "TASK-0014",
+    "task_name": "Load Testing",
+    "project": "API Gateway",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-05-09"
+  },
+  {
+    "task_id": "TASK-0015",
+    "task_name": "API Endpoints",
+    "project": "CRM Redesign",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-05-22"
+  },
+  {
+    "task_id": "TASK-0016",
+    "task_name": "Load Testing",
+    "project": "API Gateway",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-05-07"
+  },
+  {
+    "task_id": "TASK-0017",
+    "task_name": "Data Source Config",
+    "project": "Analytics Dashboard",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-05-29"
+  },
+  {
+    "task_id": "TASK-0018",
+    "task_name": "Auth Layer",
+    "project": "API Gateway",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-08-29"
+  },
+  {
+    "task_id": "TASK-0019",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-09-01"
+  },
+  {
+    "task_id": "TASK-0020",
+    "task_name": "Push Notifications",
+    "project": "Mobile App v2",
+    "assignee": "Arun Pillai",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-03-05"
+  },
+  {
+    "task_id": "TASK-0021",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Karthik Rao",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-03-25"
+  },
+  {
+    "task_id": "TASK-0022",
+    "task_name": "Load Testing",
+    "project": "API Gateway",
+    "assignee": "Arun Pillai",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-08-11"
+  },
+  {
+    "task_id": "TASK-0023",
+    "task_name": "Load Testing",
+    "project": "API Gateway",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-03-04"
+  },
+  {
+    "task_id": "TASK-0024",
+    "task_name": "Remediation Plan",
+    "project": "Security Audit",
+    "assignee": "Sneha Reddy",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-04-17"
+  },
+  {
+    "task_id": "TASK-0025",
+    "task_name": "Chart Components",
+    "project": "Analytics Dashboard",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-06-02"
+  },
+  {
+    "task_id": "TASK-0026",
+    "task_name": "Load Testing",
+    "project": "API Gateway",
+    "assignee": "Meera Gupta",
+    "priority": "Critical",
+    "status": "Completed",
+    "due_date": "2025-05-28"
+  },
+  {
+    "task_id": "TASK-0027",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-03-24"
+  },
+  {
+    "task_id": "TASK-0028",
+    "task_name": "Training Sessions",
+    "project": "ERP Migration",
+    "assignee": "Karthik Rao",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-07-02"
+  },
+  {
+    "task_id": "TASK-0029",
+    "task_name": "Beta Testing",
+    "project": "Mobile App v2",
+    "assignee": "Vikram Nair",
+    "priority": "Critical",
+    "status": "Not Started",
+    "due_date": "2025-01-20"
+  },
+  {
+    "task_id": "TASK-0030",
+    "task_name": "Push Notifications",
+    "project": "Mobile App v2",
+    "assignee": "Arjun Kumar",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-07-20"
+  },
+  {
+    "task_id": "TASK-0031",
+    "task_name": "UI Wireframes",
+    "project": "CRM Redesign",
+    "assignee": "Priya Sharma",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-03-03"
+  },
+  {
+    "task_id": "TASK-0032",
+    "task_name": "ETL Pipeline",
+    "project": "Data Warehouse",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-09-04"
+  },
+  {
+    "task_id": "TASK-0033",
+    "task_name": "Filters & Drilldown",
+    "project": "Analytics Dashboard",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-02-06"
+  },
+  {
+    "task_id": "TASK-0034",
+    "task_name": "User Training",
+    "project": "Analytics Dashboard",
+    "assignee": "Meera Gupta",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-02-27"
+  },
+  {
+    "task_id": "TASK-0035",
+    "task_name": "Filters & Drilldown",
+    "project": "Analytics Dashboard",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-02-20"
+  },
+  {
+    "task_id": "TASK-0036",
+    "task_name": "ETL Pipeline",
+    "project": "Data Warehouse",
+    "assignee": "Kavitha Iyer",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-09-13"
+  },
+  {
+    "task_id": "TASK-0037",
+    "task_name": "Export Feature",
+    "project": "Analytics Dashboard",
+    "assignee": "Rahul Patel",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-06-02"
+  },
+  {
+    "task_id": "TASK-0038",
+    "task_name": "Export Feature",
+    "project": "Analytics Dashboard",
+    "assignee": "Sneha Reddy",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-07-25"
+  },
+  {
+    "task_id": "TASK-0039",
+    "task_name": "Go-Live Planning",
+    "project": "ERP Migration",
+    "assignee": "Karthik Rao",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-01-30"
+  },
+  {
+    "task_id": "TASK-0040",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Sneha Reddy",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-04-04"
+  },
+  {
+    "task_id": "TASK-0041",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-05-09"
+  },
+  {
+    "task_id": "TASK-0042",
+    "task_name": "Chart Components",
+    "project": "Analytics Dashboard",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-07-08"
+  },
+  {
+    "task_id": "TASK-0043",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Arun Pillai",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-05-24"
+  },
+  {
+    "task_id": "TASK-0044",
+    "task_name": "Push Notifications",
+    "project": "Mobile App v2",
+    "assignee": "Rahul Patel",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-05-29"
+  },
+  {
+    "task_id": "TASK-0045",
+    "task_name": "Documentation",
+    "project": "API Gateway",
+    "assignee": "Divya Menon",
+    "priority": "Critical",
+    "status": "Review",
+    "due_date": "2025-08-06"
+  },
+  {
+    "task_id": "TASK-0046",
+    "task_name": "Data Validation",
+    "project": "Data Warehouse",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-05-13"
+  },
+  {
+    "task_id": "TASK-0047",
+    "task_name": "Beta Testing",
+    "project": "Mobile App v2",
+    "assignee": "Arun Pillai",
+    "priority": "Low",
+    "status": "Review",
+    "due_date": "2025-05-17"
+  },
+  {
+    "task_id": "TASK-0048",
+    "task_name": "Dashboard Design",
+    "project": "Customer Portal",
+    "assignee": "Divya Menon",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-01-31"
+  },
+  {
+    "task_id": "TASK-0049",
+    "task_name": "Login Flow",
+    "project": "Customer Portal",
+    "assignee": "Rahul Patel",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-02-07"
+  },
+  {
+    "task_id": "TASK-0050",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Rahul Patel",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-06-25"
+  },
+  {
+    "task_id": "TASK-0051",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-07-22"
+  },
+  {
+    "task_id": "TASK-0052",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Kavitha Iyer",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-03-10"
+  },
+  {
+    "task_id": "TASK-0053",
+    "task_name": "Login Flow",
+    "project": "Customer Portal",
+    "assignee": "Arun Pillai",
+    "priority": "Critical",
+    "status": "Not Started",
+    "due_date": "2025-07-16"
+  },
+  {
+    "task_id": "TASK-0054",
+    "task_name": "Rate Limiting",
+    "project": "API Gateway",
+    "assignee": "Karthik Rao",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-01-10"
+  },
+  {
+    "task_id": "TASK-0055",
+    "task_name": "Data Validation",
+    "project": "Data Warehouse",
+    "assignee": "Arun Pillai",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-03-14"
+  },
+  {
+    "task_id": "TASK-0056",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Karthik Rao",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-08-12"
+  },
+  {
+    "task_id": "TASK-0057",
+    "task_name": "Monitoring Setup",
+    "project": "API Gateway",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-03-07"
+  },
+  {
+    "task_id": "TASK-0058",
+    "task_name": "Admin Panel",
+    "project": "Customer Portal",
+    "assignee": "Arjun Kumar",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-05-02"
+  },
+  {
+    "task_id": "TASK-0059",
+    "task_name": "Schema Design",
+    "project": "Data Warehouse",
+    "assignee": "Divya Menon",
+    "priority": "Low",
+    "status": "Review",
+    "due_date": "2025-08-23"
+  },
+  {
+    "task_id": "TASK-0060",
+    "task_name": "API Integration",
+    "project": "Mobile App v2",
+    "assignee": "Priya Sharma",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-08-24"
+  },
+  {
+    "task_id": "TASK-0061",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-08-16"
+  },
+  {
+    "task_id": "TASK-0062",
+    "task_name": "Data Mapping",
+    "project": "ERP Migration",
+    "assignee": "Sneha Reddy",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-08-07"
+  },
+  {
+    "task_id": "TASK-0063",
+    "task_name": "Schema Design",
+    "project": "Data Warehouse",
+    "assignee": "Karthik Rao",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-10-11"
+  },
+  {
+    "task_id": "TASK-0064",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Kavitha Iyer",
+    "priority": "Low",
+    "status": "On Hold",
+    "due_date": "2025-03-24"
+  },
+  {
+    "task_id": "TASK-0065",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Sneha Reddy",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-09-26"
+  },
+  {
+    "task_id": "TASK-0066",
+    "task_name": "Email Notifications",
+    "project": "Customer Portal",
+    "assignee": "Arun Pillai",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-05-21"
+  },
+  {
+    "task_id": "TASK-0067",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-08-14"
+  },
+  {
+    "task_id": "TASK-0068",
+    "task_name": "Monitoring Setup",
+    "project": "API Gateway",
+    "assignee": "Rahul Patel",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-07-02"
+  },
+  {
+    "task_id": "TASK-0069",
+    "task_name": "Data Validation",
+    "project": "Data Warehouse",
+    "assignee": "Meera Gupta",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-02-21"
+  },
+  {
+    "task_id": "TASK-0070",
+    "task_name": "ETL Pipeline",
+    "project": "Data Warehouse",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-09-07"
+  },
+  {
+    "task_id": "TASK-0071",
+    "task_name": "User Testing",
+    "project": "CRM Redesign",
+    "assignee": "Arjun Kumar",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-07-04"
+  },
+  {
+    "task_id": "TASK-0072",
+    "task_name": "Rate Limiting",
+    "project": "API Gateway",
+    "assignee": "Rahul Patel",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-06-09"
+  },
+  {
+    "task_id": "TASK-0073",
+    "task_name": "Version Control",
+    "project": "API Gateway",
+    "assignee": "Priya Sharma",
+    "priority": "Low",
+    "status": "Not Started",
+    "due_date": "2025-06-30"
+  },
+  {
+    "task_id": "TASK-0074",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-07-04"
+  },
+  {
+    "task_id": "TASK-0075",
+    "task_name": "Backend Integration",
+    "project": "CRM Redesign",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-05-31"
+  },
+  {
+    "task_id": "TASK-0076",
+    "task_name": "Penetration Testing",
+    "project": "Security Audit",
+    "assignee": "Rahul Patel",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-07-20"
+  },
+  {
+    "task_id": "TASK-0077",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-09-28"
+  },
+  {
+    "task_id": "TASK-0078",
+    "task_name": "Rate Limiting",
+    "project": "API Gateway",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-04-12"
+  },
+  {
+    "task_id": "TASK-0079",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-04-07"
+  },
+  {
+    "task_id": "TASK-0080",
+    "task_name": "User Testing",
+    "project": "CRM Redesign",
+    "assignee": "Kavitha Iyer",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-09-01"
+  },
+  {
+    "task_id": "TASK-0081",
+    "task_name": "User Training",
+    "project": "Analytics Dashboard",
+    "assignee": "Vikram Nair",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-03-17"
+  },
+  {
+    "task_id": "TASK-0082",
+    "task_name": "Go-Live Planning",
+    "project": "ERP Migration",
+    "assignee": "Sneha Reddy",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-03-07"
+  },
+  {
+    "task_id": "TASK-0083",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-07-19"
+  },
+  {
+    "task_id": "TASK-0084",
+    "task_name": "Filters & Drilldown",
+    "project": "Analytics Dashboard",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-08-13"
+  },
+  {
+    "task_id": "TASK-0085",
+    "task_name": "Login Flow",
+    "project": "Customer Portal",
+    "assignee": "Karthik Rao",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-08-25"
+  },
+  {
+    "task_id": "TASK-0086",
+    "task_name": "Auth Layer",
+    "project": "API Gateway",
+    "assignee": "Karthik Rao",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-05-30"
+  },
+  {
+    "task_id": "TASK-0087",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-08-05"
+  },
+  {
+    "task_id": "TASK-0088",
+    "task_name": "API Integration",
+    "project": "Mobile App v2",
+    "assignee": "Meera Gupta",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-04-17"
+  },
+  {
+    "task_id": "TASK-0089",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-06-25"
+  },
+  {
+    "task_id": "TASK-0090",
+    "task_name": "Dashboard Design",
+    "project": "Customer Portal",
+    "assignee": "Karthik Rao",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-04-15"
+  },
+  {
+    "task_id": "TASK-0091",
+    "task_name": "Load Testing",
+    "project": "API Gateway",
+    "assignee": "Arun Pillai",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-07-15"
+  },
+  {
+    "task_id": "TASK-0092",
+    "task_name": "Remediation Plan",
+    "project": "Security Audit",
+    "assignee": "Meera Gupta",
+    "priority": "Critical",
+    "status": "Completed",
+    "due_date": "2025-08-22"
+  },
+  {
+    "task_id": "TASK-0093",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-08-07"
+  },
+  {
+    "task_id": "TASK-0094",
+    "task_name": "BI Reporting",
+    "project": "Data Warehouse",
+    "assignee": "Divya Menon",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-09-26"
+  },
+  {
+    "task_id": "TASK-0095",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-03-23"
+  },
+  {
+    "task_id": "TASK-0096",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-08-09"
+  },
+  {
+    "task_id": "TASK-0097",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Kavitha Iyer",
+    "priority": "Critical",
+    "status": "Review",
+    "due_date": "2025-05-13"
+  },
+  {
+    "task_id": "TASK-0098",
+    "task_name": "Penetration Testing",
+    "project": "Security Audit",
+    "assignee": "Karthik Rao",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-04-16"
+  },
+  {
+    "task_id": "TASK-0099",
+    "task_name": "Login Flow",
+    "project": "Customer Portal",
+    "assignee": "Vikram Nair",
+    "priority": "Critical",
+    "status": "Review",
+    "due_date": "2025-02-17"
+  },
+  {
+    "task_id": "TASK-0100",
+    "task_name": "Training Sessions",
+    "project": "ERP Migration",
+    "assignee": "Arun Pillai",
+    "priority": "High",
+    "status": "Not Started",
+    "due_date": "2025-06-10"
+  },
+  {
+    "task_id": "TASK-0101",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Karthik Rao",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-07-13"
+  },
+  {
+    "task_id": "TASK-0102",
+    "task_name": "Security Review",
+    "project": "Data Warehouse",
+    "assignee": "Karthik Rao",
+    "priority": "Low",
+    "status": "Review",
+    "due_date": "2025-01-28"
+  },
+  {
+    "task_id": "TASK-0103",
+    "task_name": "Remediation Plan",
+    "project": "Security Audit",
+    "assignee": "Meera Gupta",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-04-15"
+  },
+  {
+    "task_id": "TASK-0104",
+    "task_name": "API Integration",
+    "project": "Mobile App v2",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-10-09"
+  },
+  {
+    "task_id": "TASK-0105",
+    "task_name": "Documentation",
+    "project": "Data Warehouse",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-04-13"
+  },
+  {
+    "task_id": "TASK-0106",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-07-15"
+  },
+  {
+    "task_id": "TASK-0107",
+    "task_name": "API Integration",
+    "project": "Mobile App v2",
+    "assignee": "Vikram Nair",
+    "priority": "Low",
+    "status": "Review",
+    "due_date": "2025-05-25"
+  },
+  {
+    "task_id": "TASK-0108",
+    "task_name": "Security Review",
+    "project": "Data Warehouse",
+    "assignee": "Kavitha Iyer",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-05-22"
+  },
+  {
+    "task_id": "TASK-0109",
+    "task_name": "Data Source Config",
+    "project": "Analytics Dashboard",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-01-19"
+  },
+  {
+    "task_id": "TASK-0110",
+    "task_name": "Training Sessions",
+    "project": "ERP Migration",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-03-08"
+  },
+  {
+    "task_id": "TASK-0111",
+    "task_name": "Documentation",
+    "project": "Data Warehouse",
+    "assignee": "Kavitha Iyer",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-08-05"
+  },
+  {
+    "task_id": "TASK-0112",
+    "task_name": "Vulnerability Scan",
+    "project": "Security Audit",
+    "assignee": "Sneha Reddy",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-03-12"
+  },
+  {
+    "task_id": "TASK-0113",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Rahul Patel",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-08-06"
+  },
+  {
+    "task_id": "TASK-0114",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Rahul Patel",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-03-03"
+  },
+  {
+    "task_id": "TASK-0115",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Karthik Rao",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-06-21"
+  },
+  {
+    "task_id": "TASK-0116",
+    "task_name": "API Integration",
+    "project": "Mobile App v2",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-09-08"
+  },
+  {
+    "task_id": "TASK-0117",
+    "task_name": "Chart Components",
+    "project": "Analytics Dashboard",
+    "assignee": "Karthik Rao",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-08-01"
+  },
+  {
+    "task_id": "TASK-0118",
+    "task_name": "ETL Pipeline",
+    "project": "Data Warehouse",
+    "assignee": "Divya Menon",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-04-07"
+  },
+  {
+    "task_id": "TASK-0119",
+    "task_name": "Admin Panel",
+    "project": "Customer Portal",
+    "assignee": "Karthik Rao",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-06-22"
+  },
+  {
+    "task_id": "TASK-0120",
+    "task_name": "API Endpoints",
+    "project": "CRM Redesign",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-10-26"
+  },
+  {
+    "task_id": "TASK-0121",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-05-07"
+  },
+  {
+    "task_id": "TASK-0122",
+    "task_name": "iOS Build",
+    "project": "Mobile App v2",
+    "assignee": "Vikram Nair",
+    "priority": "Critical",
+    "status": "Not Started",
+    "due_date": "2025-10-22"
+  },
+  {
+    "task_id": "TASK-0123",
+    "task_name": "Data Source Config",
+    "project": "Analytics Dashboard",
+    "assignee": "Arjun Kumar",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-06-23"
+  },
+  {
+    "task_id": "TASK-0124",
+    "task_name": "Vulnerability Scan",
+    "project": "Security Audit",
+    "assignee": "Vikram Nair",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-04-30"
+  },
+  {
+    "task_id": "TASK-0125",
+    "task_name": "Data Source Config",
+    "project": "Analytics Dashboard",
+    "assignee": "Karthik Rao",
+    "priority": "Low",
+    "status": "On Hold",
+    "due_date": "2025-08-05"
+  },
+  {
+    "task_id": "TASK-0126",
+    "task_name": "UAT Testing",
+    "project": "ERP Migration",
+    "assignee": "Karthik Rao",
+    "priority": "High",
+    "status": "Not Started",
+    "due_date": "2025-06-29"
+  },
+  {
+    "task_id": "TASK-0127",
+    "task_name": "Beta Testing",
+    "project": "Mobile App v2",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-09-21"
+  },
+  {
+    "task_id": "TASK-0128",
+    "task_name": "Module Configuration",
+    "project": "ERP Migration",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-06-25"
+  },
+  {
+    "task_id": "TASK-0129",
+    "task_name": "Rate Limiting",
+    "project": "API Gateway",
+    "assignee": "Arun Pillai",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-08-28"
+  },
+  {
+    "task_id": "TASK-0130",
+    "task_name": "iOS Build",
+    "project": "Mobile App v2",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-05-14"
+  },
+  {
+    "task_id": "TASK-0131",
+    "task_name": "Version Control",
+    "project": "API Gateway",
+    "assignee": "Kavitha Iyer",
+    "priority": "Critical",
+    "status": "Completed",
+    "due_date": "2025-03-11"
+  },
+  {
+    "task_id": "TASK-0132",
+    "task_name": "Vulnerability Scan",
+    "project": "Security Audit",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-08-07"
+  },
+  {
+    "task_id": "TASK-0133",
+    "task_name": "Report Writing",
+    "project": "Security Audit",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-04-19"
+  },
+  {
+    "task_id": "TASK-0134",
+    "task_name": "iOS Build",
+    "project": "Mobile App v2",
+    "assignee": "Karthik Rao",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-07-13"
+  },
+  {
+    "task_id": "TASK-0135",
+    "task_name": "Database Schema",
+    "project": "CRM Redesign",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-03-01"
+  },
+  {
+    "task_id": "TASK-0136",
+    "task_name": "Remediation Plan",
+    "project": "Security Audit",
+    "assignee": "Kavitha Iyer",
+    "priority": "Critical",
+    "status": "Completed",
+    "due_date": "2025-05-27"
+  },
+  {
+    "task_id": "TASK-0137",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-05-24"
+  },
+  {
+    "task_id": "TASK-0138",
+    "task_name": "Security Review",
+    "project": "Data Warehouse",
+    "assignee": "Rahul Patel",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-07-31"
+  },
+  {
+    "task_id": "TASK-0139",
+    "task_name": "Admin Panel",
+    "project": "Customer Portal",
+    "assignee": "Kavitha Iyer",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-07-30"
+  },
+  {
+    "task_id": "TASK-0140",
+    "task_name": "BI Reporting",
+    "project": "Data Warehouse",
+    "assignee": "Rahul Patel",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-07-02"
+  },
+  {
+    "task_id": "TASK-0141",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Divya Menon",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-10-03"
+  },
+  {
+    "task_id": "TASK-0142",
+    "task_name": "UAT Testing",
+    "project": "ERP Migration",
+    "assignee": "Divya Menon",
+    "priority": "Low",
+    "status": "On Hold",
+    "due_date": "2025-03-18"
+  },
+  {
+    "task_id": "TASK-0143",
+    "task_name": "Admin Panel",
+    "project": "Customer Portal",
+    "assignee": "Kavitha Iyer",
+    "priority": "High",
+    "status": "Not Started",
+    "due_date": "2025-07-12"
+  },
+  {
+    "task_id": "TASK-0144",
+    "task_name": "UI Wireframes",
+    "project": "CRM Redesign",
+    "assignee": "Arjun Kumar",
+    "priority": "Low",
+    "status": "Not Started",
+    "due_date": "2025-04-05"
+  },
+  {
+    "task_id": "TASK-0145",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Arjun Kumar",
+    "priority": "Low",
+    "status": "Not Started",
+    "due_date": "2025-05-01"
+  },
+  {
+    "task_id": "TASK-0146",
+    "task_name": "Backend Integration",
+    "project": "CRM Redesign",
+    "assignee": "Meera Gupta",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-02-25"
+  },
+  {
+    "task_id": "TASK-0147",
+    "task_name": "Penetration Testing",
+    "project": "Security Audit",
+    "assignee": "Meera Gupta",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-03-08"
+  },
+  {
+    "task_id": "TASK-0148",
+    "task_name": "Database Schema",
+    "project": "CRM Redesign",
+    "assignee": "Meera Gupta",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-02-13"
+  },
+  {
+    "task_id": "TASK-0149",
+    "task_name": "Module Configuration",
+    "project": "ERP Migration",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-05-20"
+  },
+  {
+    "task_id": "TASK-0150",
+    "task_name": "Data Source Config",
+    "project": "Analytics Dashboard",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-06-08"
+  },
+  {
+    "task_id": "TASK-0151",
+    "task_name": "Payment Integration",
+    "project": "Customer Portal",
+    "assignee": "Vikram Nair",
+    "priority": "Low",
+    "status": "In Progress",
+    "due_date": "2025-06-17"
+  },
+  {
+    "task_id": "TASK-0152",
+    "task_name": "Export Feature",
+    "project": "Analytics Dashboard",
+    "assignee": "Kavitha Iyer",
+    "priority": "Critical",
+    "status": "Completed",
+    "due_date": "2025-06-16"
+  },
+  {
+    "task_id": "TASK-0153",
+    "task_name": "UAT Testing",
+    "project": "ERP Migration",
+    "assignee": "Arun Pillai",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-04-16"
+  },
+  {
+    "task_id": "TASK-0154",
+    "task_name": "Report Writing",
+    "project": "Security Audit",
+    "assignee": "Vikram Nair",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-03-08"
+  },
+  {
+    "task_id": "TASK-0155",
+    "task_name": "Admin Panel",
+    "project": "Customer Portal",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-09-04"
+  },
+  {
+    "task_id": "TASK-0156",
+    "task_name": "Vulnerability Scan",
+    "project": "Security Audit",
+    "assignee": "Divya Menon",
+    "priority": "High",
+    "status": "Not Started",
+    "due_date": "2025-09-01"
+  },
+  {
+    "task_id": "TASK-0157",
+    "task_name": "User Testing",
+    "project": "CRM Redesign",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-03-05"
+  },
+  {
+    "task_id": "TASK-0158",
+    "task_name": "Penetration Testing",
+    "project": "Security Audit",
+    "assignee": "Kavitha Iyer",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-07-07"
+  },
+  {
+    "task_id": "TASK-0159",
+    "task_name": "Payment Integration",
+    "project": "Customer Portal",
+    "assignee": "Vikram Nair",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-05-21"
+  },
+  {
+    "task_id": "TASK-0160",
+    "task_name": "Data Mapping",
+    "project": "ERP Migration",
+    "assignee": "Rahul Patel",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-05-22"
+  },
+  {
+    "task_id": "TASK-0161",
+    "task_name": "Export Feature",
+    "project": "Analytics Dashboard",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-05-13"
+  },
+  {
+    "task_id": "TASK-0162",
+    "task_name": "Monitoring Setup",
+    "project": "API Gateway",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-07-21"
+  },
+  {
+    "task_id": "TASK-0163",
+    "task_name": "Auth Layer",
+    "project": "API Gateway",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-07-15"
+  },
+  {
+    "task_id": "TASK-0164",
+    "task_name": "Chart Components",
+    "project": "Analytics Dashboard",
+    "assignee": "Sneha Reddy",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-08-31"
+  },
+  {
+    "task_id": "TASK-0165",
+    "task_name": "QA Testing",
+    "project": "Customer Portal",
+    "assignee": "Arun Pillai",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-08-01"
+  },
+  {
+    "task_id": "TASK-0166",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-06-26"
+  },
+  {
+    "task_id": "TASK-0167",
+    "task_name": "Email Notifications",
+    "project": "Customer Portal",
+    "assignee": "Rahul Patel",
+    "priority": "Low",
+    "status": "Review",
+    "due_date": "2025-03-04"
+  },
+  {
+    "task_id": "TASK-0168",
+    "task_name": "UI Wireframes",
+    "project": "CRM Redesign",
+    "assignee": "Priya Sharma",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-04-16"
+  },
+  {
+    "task_id": "TASK-0169",
+    "task_name": "Access Review",
+    "project": "Security Audit",
+    "assignee": "Karthik Rao",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-04-05"
+  },
+  {
+    "task_id": "TASK-0170",
+    "task_name": "Beta Testing",
+    "project": "Mobile App v2",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-04-05"
+  },
+  {
+    "task_id": "TASK-0171",
+    "task_name": "Data Validation",
+    "project": "Data Warehouse",
+    "assignee": "Arun Pillai",
+    "priority": "Low",
+    "status": "On Hold",
+    "due_date": "2025-02-23"
+  },
+  {
+    "task_id": "TASK-0172",
+    "task_name": "UI Wireframes",
+    "project": "CRM Redesign",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-04-06"
+  },
+  {
+    "task_id": "TASK-0173",
+    "task_name": "Push Notifications",
+    "project": "Mobile App v2",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-09-18"
+  },
+  {
+    "task_id": "TASK-0174",
+    "task_name": "Database Schema",
+    "project": "CRM Redesign",
+    "assignee": "Vikram Nair",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-05-15"
+  },
+  {
+    "task_id": "TASK-0175",
+    "task_name": "User Training",
+    "project": "Analytics Dashboard",
+    "assignee": "Kavitha Iyer",
+    "priority": "Critical",
+    "status": "On Hold",
+    "due_date": "2025-04-02"
+  },
+  {
+    "task_id": "TASK-0176",
+    "task_name": "Database Schema",
+    "project": "CRM Redesign",
+    "assignee": "Vikram Nair",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-09-21"
+  },
+  {
+    "task_id": "TASK-0177",
+    "task_name": "API Endpoints",
+    "project": "CRM Redesign",
+    "assignee": "Meera Gupta",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-02-10"
+  },
+  {
+    "task_id": "TASK-0178",
+    "task_name": "UI Wireframes",
+    "project": "CRM Redesign",
+    "assignee": "Sneha Reddy",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-09-30"
+  },
+  {
+    "task_id": "TASK-0179",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Arjun Kumar",
+    "priority": "Critical",
+    "status": "In Progress",
+    "due_date": "2025-09-14"
+  },
+  {
+    "task_id": "TASK-0180",
+    "task_name": "Backend Integration",
+    "project": "CRM Redesign",
+    "assignee": "Arun Pillai",
+    "priority": "Critical",
+    "status": "On Hold",
+    "due_date": "2025-07-02"
+  },
+  {
+    "task_id": "TASK-0181",
+    "task_name": "Rollback Plan",
+    "project": "ERP Migration",
+    "assignee": "Vikram Nair",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-06-14"
+  },
+  {
+    "task_id": "TASK-0182",
+    "task_name": "Dashboard Design",
+    "project": "Customer Portal",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-04-07"
+  },
+  {
+    "task_id": "TASK-0183",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Rahul Patel",
+    "priority": "Low",
+    "status": "Not Started",
+    "due_date": "2025-09-20"
+  },
+  {
+    "task_id": "TASK-0184",
+    "task_name": "Beta Testing",
+    "project": "Mobile App v2",
+    "assignee": "Arun Pillai",
+    "priority": "Medium",
+    "status": "In Progress",
+    "due_date": "2025-08-01"
+  },
+  {
+    "task_id": "TASK-0185",
+    "task_name": "UI Wireframes",
+    "project": "CRM Redesign",
+    "assignee": "Arun Pillai",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-06-11"
+  },
+  {
+    "task_id": "TASK-0186",
+    "task_name": "App Store Review",
+    "project": "Mobile App v2",
+    "assignee": "Priya Sharma",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-05-05"
+  },
+  {
+    "task_id": "TASK-0187",
+    "task_name": "User Training",
+    "project": "Analytics Dashboard",
+    "assignee": "Sneha Reddy",
+    "priority": "Low",
+    "status": "Not Started",
+    "due_date": "2025-09-04"
+  },
+  {
+    "task_id": "TASK-0188",
+    "task_name": "User Testing",
+    "project": "CRM Redesign",
+    "assignee": "Vikram Nair",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-09-02"
+  },
+  {
+    "task_id": "TASK-0189",
+    "task_name": "App Store Review",
+    "project": "Mobile App v2",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-05-27"
+  },
+  {
+    "task_id": "TASK-0190",
+    "task_name": "Chart Components",
+    "project": "Analytics Dashboard",
+    "assignee": "Rahul Patel",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-08-29"
+  },
+  {
+    "task_id": "TASK-0191",
+    "task_name": "Schema Design",
+    "project": "Data Warehouse",
+    "assignee": "Divya Menon",
+    "priority": "High",
+    "status": "Not Started",
+    "due_date": "2025-05-08"
+  },
+  {
+    "task_id": "TASK-0192",
+    "task_name": "Schema Design",
+    "project": "Data Warehouse",
+    "assignee": "Meera Gupta",
+    "priority": "Critical",
+    "status": "Completed",
+    "due_date": "2025-08-16"
+  },
+  {
+    "task_id": "TASK-0193",
+    "task_name": "Monitoring Setup",
+    "project": "API Gateway",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-01-29"
+  },
+  {
+    "task_id": "TASK-0194",
+    "task_name": "KPI Definition",
+    "project": "Analytics Dashboard",
+    "assignee": "Sneha Reddy",
+    "priority": "Low",
+    "status": "On Hold",
+    "due_date": "2025-06-12"
+  },
+  {
+    "task_id": "TASK-0195",
+    "task_name": "Monitoring Setup",
+    "project": "API Gateway",
+    "assignee": "Divya Menon",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-08-15"
+  },
+  {
+    "task_id": "TASK-0196",
+    "task_name": "Sign-off",
+    "project": "Security Audit",
+    "assignee": "Arjun Kumar",
+    "priority": "Medium",
+    "status": "On Hold",
+    "due_date": "2025-08-13"
+  },
+  {
+    "task_id": "TASK-0197",
+    "task_name": "Admin Panel",
+    "project": "Customer Portal",
+    "assignee": "Meera Gupta",
+    "priority": "High",
+    "status": "Not Started",
+    "due_date": "2025-06-07"
+  },
+  {
+    "task_id": "TASK-0198",
+    "task_name": "Schema Design",
+    "project": "Data Warehouse",
+    "assignee": "Arun Pillai",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-07-08"
+  },
+  {
+    "task_id": "TASK-0199",
+    "task_name": "Training Sessions",
+    "project": "ERP Migration",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "Not Started",
+    "due_date": "2025-06-01"
+  },
+  {
+    "task_id": "TASK-0200",
+    "task_name": "UAT Testing",
+    "project": "ERP Migration",
+    "assignee": "Divya Menon",
+    "priority": "Low",
+    "status": "On Hold",
+    "due_date": "2025-08-06"
+  },
+  {
+    "task_id": "TASK-0201",
+    "task_name": "Go-Live Planning",
+    "project": "ERP Migration",
+    "assignee": "Rahul Patel",
+    "priority": "Low",
+    "status": "Completed",
+    "due_date": "2025-09-23"
+  },
+  {
+    "task_id": "TASK-0202",
+    "task_name": "Documentation",
+    "project": "API Gateway",
+    "assignee": "Rahul Patel",
+    "priority": "Medium",
+    "status": "Review",
+    "due_date": "2025-07-11"
+  },
+  {
+    "task_id": "TASK-0203",
+    "task_name": "Report Writing",
+    "project": "Security Audit",
+    "assignee": "Arjun Kumar",
+    "priority": "Low",
+    "status": "On Hold",
+    "due_date": "2025-04-12"
+  },
+  {
+    "task_id": "TASK-0204",
+    "task_name": "Export Feature",
+    "project": "Analytics Dashboard",
+    "assignee": "Priya Sharma",
+    "priority": "High",
+    "status": "In Progress",
+    "due_date": "2025-04-09"
+  },
+  {
+    "task_id": "TASK-0205",
+    "task_name": "Android Build",
+    "project": "Mobile App v2",
+    "assignee": "Arun Pillai",
+    "priority": "High",
+    "status": "Completed",
+    "due_date": "2025-09-16"
+  },
+  {
+    "task_id": "TASK-0206",
+    "task_name": "ETL Pipeline",
+    "project": "Data Warehouse",
+    "assignee": "Arjun Kumar",
+    "priority": "High",
+    "status": "On Hold",
+    "due_date": "2025-03-29"
+  },
+  {
+    "task_id": "TASK-0207",
+    "task_name": "Penetration Testing",
+    "project": "Security Audit",
+    "assignee": "Divya Menon",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-08-05"
+  },
+  {
+    "task_id": "TASK-0208",
+    "task_name": "Data Source Config",
+    "project": "Analytics Dashboard",
+    "assignee": "Priya Sharma",
+    "priority": "Critical",
+    "status": "Review",
+    "due_date": "2025-07-13"
+  },
+  {
+    "task_id": "TASK-0209",
+    "task_name": "BI Reporting",
+    "project": "Data Warehouse",
+    "assignee": "Divya Menon",
+    "priority": "Medium",
+    "status": "Completed",
+    "due_date": "2025-06-08"
+  },
+  {
+    "task_id": "TASK-0210",
+    "task_name": "Performance Tuning",
+    "project": "CRM Redesign",
+    "assignee": "Rahul Patel",
+    "priority": "High",
+    "status": "Review",
+    "due_date": "2025-09-09"
+  }
+]
